@@ -58,7 +58,7 @@ export default function Login() {
       <div className="login-card">
         <h1 className="crm-logo"><img src={logo} alt="logo" className="img-fluid mb-2" width={300} /></h1>
 
-        <h2 className="login-heading">Log in to Admin Dashboard 67</h2>
+        <h2 className="login-heading">Log in to Admin Dashboard !</h2>
         <p className="login-subtext">
           Welcome back! Please enter your details.
         </p>
